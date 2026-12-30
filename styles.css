@@ -110,13 +110,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: #fda4af;
   margin-bottom: 14px;
 }
-.eyebrow::before {
+/* .eyebrow::before {
   content: "";
   width: 28px;
   height: 2px;
   background: var(--primary);
   border-radius: 2px;
-}
+} */
 
 .section {
   padding: 72px 0;
