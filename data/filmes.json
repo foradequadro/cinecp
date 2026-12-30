@@ -1,0 +1,256 @@
+{
+  "programacao": {
+    "periodo": "03/12 a 09/12",
+    "filmes": [
+      {
+        "id": "homem-aranha",
+        "titulo": "Homem-Aranha: Um Novo Dia (Versão Estendida)",
+        "poster": "https://static.wixstatic.com/media/8f77e7_b87ddfe426db44b08a9c18a9a6f67e4a~mv2.jpg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_b87ddfe426db44b08a9c18a9a6f67e4a~mv2.jpg",
+        "classificacao": "12",
+        "duracao": "2h 20min",
+        "genero": "Ação, Aventura",
+        "sinopse": "Peter Parker enfrenta novas ameaças em uma versão estendida com cenas inéditas. Uma experiência maior para ver na tela grande.",
+        "sala": "Sala 1",
+        "destaque": false,
+        "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/Homem-Aranha-Um-novo-novo-dia-versao-estendida/99538",
+        "sessoes": [
+          {
+            "dias": [
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Qua a Dom",
+            "hora": "18:30",
+            "lang": "DUB"
+          },
+          {
+            "dias": [
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Qua a Dom",
+            "hora": "21:30",
+            "lang": "DUB"
+          },
+          {
+            "dias": [
+              "ter"
+            ],
+            "label": "Terça",
+            "hora": "18:30",
+            "lang": "DUB",
+            "promo": true
+          },
+          {
+            "dias": [
+              "ter"
+            ],
+            "label": "Terça",
+            "hora": "21:30",
+            "lang": "LEG",
+            "promo": true,
+            "obs": "Legendado"
+          }
+        ]
+      },
+      {
+        "id": "enfeiticadas",
+        "titulo": "Enfeiticadas: Bem-vindos a Hexe",
+        "poster": "https://static.wixstatic.com/media/8f77e7_ce764764c97043c58e34050ea8b49ab3~mv2.jpeg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_ce764764c97043c58e34050ea8b49ab3~mv2.jpeg",
+        "classificacao": "10",
+        "duracao": "1h 45min",
+        "genero": "Animação, Família",
+        "sinopse": "Uma aventura encantada para toda a família, cheia de magia, humor e confusões em um mundo de bruxas.",
+        "sala": "Sala 1",
+        "destaque": false,
+        "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/Enfeiticadas-Bem-vindos-a-Hexe/95824",
+        "sessoes": [
+          {
+            "dias": [
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Qua a Dom",
+            "hora": "13:30",
+            "lang": "DUB"
+          },
+          {
+            "dias": [
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Qua a Dom",
+            "hora": "16:00",
+            "lang": "DUB"
+          }
+        ]
+      },
+      {
+        "id": "jogos-vorazes",
+        "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+        "poster": "https://static.wixstatic.com/media/8f77e7_5b3a75fe8f6a4cabb802b1ef68e8743b~mv2.jpg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_5b3a75fe8f6a4cabb802b1ef68e8743b~mv2.jpg",
+        "classificacao": "14",
+        "duracao": "2h 40min",
+        "genero": "Ação, Ficção",
+        "sinopse": "O retorno ao universo de Panem em um capítulo intenso sobre coragem, poder e sobrevivência.",
+        "sala": "Sala 2",
+        "destaque": false,
+        "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/Jogos-Vorazes-Amanhecer-na-Colheita/90056",
+        "sessoes": [
+          {
+            "dias": [
+              "ter",
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Ter a Dom",
+            "hora": "18:30",
+            "lang": "DUB",
+            "promoDay": "ter"
+          }
+        ]
+      },
+      {
+        "id": "gatola-da-cartola",
+        "titulo": "O Gatola da Cartola",
+        "poster": "https://static.wixstatic.com/media/8f77e7_bf652269c98b4b129f6225d5de9432b1~mv2.jpg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_bf652269c98b4b129f6225d5de9432b1~mv2.jpg",
+        "classificacao": "L",
+        "duracao": "1h 35min",
+        "genero": "Animação, Comédia",
+        "sinopse": "Uma aventura divertida e colorida para as crianças, com muita confusão e boas risadas.",
+        "sala": "Sala 2",
+        "destaque": false,
+        "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/O-Gatola-da-Cartola/90054",
+        "sessoes": [
+          {
+            "dias": [
+              "ter",
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Ter a Dom",
+            "hora": "14:00",
+            "lang": "DUB",
+            "promoDay": "ter"
+          }
+        ]
+      },
+      {
+        "id": "entrando-numa-grande-fria",
+        "titulo": "Entrando Numa Grande Fria",
+        "poster": "https://static.wixstatic.com/media/8f77e7_a5b27319bf0a44d6842465acbc00ce42~mv2.jpeg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_a5b27319bf0a44d6842465acbc00ce42~mv2.jpeg",
+        "classificacao": "12",
+        "duracao": "1h 50min",
+        "genero": "Comédia",
+        "sinopse": "Uma comédia cheia de situações imprevisíveis para quem quer dar boas risadas no cinema.",
+        "sala": "Sala 2",
+        "destaque": false,
+        "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/Entrando-Numa-Grande-Fria/95836",
+        "sessoes": [
+          {
+            "dias": [
+              "ter",
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Ter a Dom",
+            "hora": "16:20",
+            "lang": "DUB",
+            "promoDay": "ter"
+          }
+        ]
+      },
+      {
+        "id": "noite-ainda-mais-infeliz",
+        "titulo": "Noite Ainda Mais Infeliz",
+        "poster": "https://static.wixstatic.com/media/8f77e7_246b97dc0f374199a9b537b833488ccc~mv2.jpg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_246b97dc0f374199a9b537b833488ccc~mv2.jpg",
+        "classificacao": "16",
+        "duracao": "1h 55min",
+        "genero": "Terror, Comédia",
+        "sinopse": "Uma sequência ainda mais caótica e assustadora, misturando tensão e humor ácido.",
+        "sala": "Sala 2",
+        "destaque": false,
+        "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/Noite-Ainda-Mais-Infeliz/98048",
+        "sessoes": [
+          {
+            "dias": [
+              "ter",
+              "qua",
+              "qui",
+              "sex",
+              "sab",
+              "dom"
+            ],
+            "label": "Ter a Dom",
+            "hora": "21:30",
+            "lang": "DUB",
+            "promoDay": "ter"
+          }
+        ]
+      }
+    ]
+  },
+  "destaque": {
+    "titulo": "Vingadores: Doutor Destino",
+    "poster": "https://static.wixstatic.com/media/8f77e7_94ec336018b541c4a199cff6072afc20~mv2.jpeg/v1/fill/w_520,h_760,al_c,q_85,enc_avif,quality_auto/8f77e7_94ec336018b541c4a199cff6072afc20~mv2.jpeg",
+    "classificacao": "14",
+    "duracao": "A confirmar",
+    "genero": "Ação, Super-herói",
+    "selo": "Pré-venda disponível",
+    "info": "Pré-estreia 16/12 às 00:10 • Estreia 17/12",
+    "compraUrl": "https://www.veloxtickets.com/Portal/Evento/Cinema/Cornelio-Procopio/Vingadores-Doutor-Destino/90060"
+  },
+  "emBreve": [
+    {
+      "titulo": "Zootopia 2",
+      "data": "Em breve",
+      "poster": "https://static.wixstatic.com/media/8f77e7_6133813ea6f8449ca9593f0e1976012c~mv2.jpg/v1/fill/w_420,h_630,al_c,q_85,enc_avif,quality_auto/8f77e7_6133813ea6f8449ca9593f0e1976012c~mv2.jpg"
+    },
+    {
+      "titulo": "Mufasa: O Rei Leão",
+      "data": "Em breve",
+      "poster": "https://static.wixstatic.com/media/8f77e7_1b27aed006d5409a81b4f01cbb60fdfd~mv2.jpg/v1/fill/w_420,h_630,al_c,q_85,enc_avif,quality_auto/8f77e7_1b27aed006d5409a81b4f01cbb60fdfd~mv2.jpg"
+    },
+    {
+      "titulo": "Wicked: Parte 2",
+      "data": "Em breve",
+      "poster": "https://static.wixstatic.com/media/8f77e7_f8663093d5d041c3af60d8fc089083ca~mv2.jpeg/v1/fill/w_420,h_630,al_c,q_85,enc_avif,quality_auto/8f77e7_f8663093d5d041c3af60d8fc089083ca~mv2.jpeg"
+    },
+    {
+      "titulo": "Sonic 3",
+      "data": "Em breve",
+      "poster": "https://static.wixstatic.com/media/8f77e7_41ab36513b974a109be4d4e98df54e1f~mv2.jpg/v1/fill/w_420,h_630,al_c,q_85,enc_avif,quality_auto/8f77e7_41ab36513b974a109be4d4e98df54e1f~mv2.jpg"
+    },
+    {
+      "titulo": "Superman",
+      "data": "Em breve",
+      "poster": "https://static.wixstatic.com/media/8f77e7_eac391fc7ebd4875b025973357316e8b~mv2.jpeg/v1/fill/w_420,h_630,al_c,q_85,enc_avif,quality_auto/8f77e7_eac391fc7ebd4875b025973357316e8b~mv2.jpeg"
+    },
+    {
+      "titulo": "Capitão América: Admirável Mundo Novo",
+      "data": "Em breve",
+      "poster": "https://static.wixstatic.com/media/8f77e7_ab78fee9cfc640eb83cf662f50f513cf~mv2.jpg/v1/fill/w_420,h_630,al_c,q_85,enc_avif,quality_auto/8f77e7_ab78fee9cfc640eb83cf662f50f513cf~mv2.jpg"
+    }
+  ]
+}

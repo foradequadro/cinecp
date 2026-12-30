@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cine Cornélio Procópio - programação, horários, preços e compra de ingressos. Cinema com projeção Full Laser no centro de Cornélio Procópio.">
+  <title>Cine Cornélio Procópio | Programação e Ingressos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#programacao">Pular para a programação</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Cine Cornélio Procópio, início">
+        <img class="brand-logo" src="assets/Identidade%20Visual%20CineCP%20principal.png" alt="Cine Cornélio Procópio" width="1117" height="293" decoding="async">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
+        <a href="#programacao">Programação</a>
+        <a href="#em-breve">Em breve</a>
+        <a href="#precos">Preços</a>
+        <a href="#informacoes">Informações</a>
+        <a class="btn btn-sm btn-primary" href="https://www.veloxtickets.com/Portal/Ingresso/Cinema/Cornelio-Procopio" target="_blank" rel="noopener noreferrer">Comprar ingresso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Cinema no centro de Cornélio Procópio</p>
+          <h1>O cinema da cidade, com a experiência que você merece.</h1>
+          <p class="hero-lead">Confira a programação, escolha sua sessão e garanta seu ingresso em poucos cliques. Projeção <strong>Full Laser</strong>, conforto e os melhores lançamentos.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#programacao">Ver programação de hoje</a>
+            <a class="btn btn-secondary" href="https://wa.me/554391248744?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20Cine%20Corn%C3%A9lio%20Proc%C3%B3pio." target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Destaques">
+            <li><span class="dot"></span>2 salas</li>
+            <li><span class="dot"></span>Compra online pela Velox</li>
+            <li><span class="dot"></span>Bomboniere com delivery no iFood</li>
+          </ul>
+        </div>
+
+        <div class="hero-featured" id="heroFeatured" aria-label="Filme em destaque">
+          <!-- Preenchido pelo JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-info" aria-label="Informações rápidas">
+      <div class="container quick-info-grid">
+        <div class="quick-card">
+          <span class="quick-icon" aria-hidden="true">📍</span>
+          <div>
+            <strong>Onde estamos</strong>
+            <p>Av. XV de Novembro, 84 - Centro</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon" aria-hidden="true">🕒</span>
+          <div>
+            <strong>Programação</strong>
+            <p>Atualizada toda quinta-feira</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon" aria-hidden="true">🎟️</span>
+          <div>
+            <strong>Ingressos</strong>
+            <p>Compre online com segurança</p>
+          </div>
+        </div>
+        <div class="quick-card">
+          <span class="quick-icon" aria-hidden="true">🍿</span>
+          <div>
+            <strong>Bomboniere</strong>
+            <p><a class="inline-link" href="https://www.ifood.com.br/delivery/cornelio-procopio-pr/cine-cornelio-procopio-setor-01/a8b0571d-1a76-40cf-8d56-7292cf086f65" target="_blank" rel="noopener noreferrer">Peça pelo iFood</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programacao">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">Programação</p>
+            <h2>Em cartaz</h2>
+            <p class="section-lead">Escolha o dia e veja os horários de cada filme. Clique em um horário para comprar o ingresso.</p>
+          </div>
+          <div class="program-meta">
+            <span class="meta-pill" id="programPeriod">Semana: 03/12 a 09/12</span>
+          </div>
+        </div>
+
+        <div class="filters" aria-label="Filtro de dias">
+          <button class="filter-btn active" data-filter="hoje">Hoje</button>
+          <button class="filter-btn" data-filter="amanha">Amanhã</button>
+          <button class="filter-btn" data-filter="semana">Semana toda</button>
+          <button class="filter-btn" data-filter="promocao">Promoção</button>
+        </div>
+
+        <p class="filter-note" id="filterNote">Mostrando sessões disponíveis para <strong>hoje</strong>.</p>
+
+        <div class="movies-grid" id="moviesGrid" aria-live="polite">
+          <!-- Preenchido pelo JS -->
+        </div>
+
+        <p class="schedule-footnote">* Programação sujeita a alteração. Confirme a sessão no momento da compra. A programação é atualizada todas as quintas-feiras.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="em-breve">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Próximos lançamentos</p>
+          <h2>Em breve</h2>
+          <p class="section-lead">Fique de olho no que está chegando nas telonas.</p>
+        </div>
+        <div class="coming-grid" id="comingGrid">
+          <!-- Preenchido pelo JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="precos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Valores e promoções</p>
+          <h2>Preços transparentes</h2>
+          <p class="section-lead">Valores de referência para você planejar sua ida ao cinema. A confirmação final é exibida na compra.</p>
+        </div>
+
+        <div class="prices-grid">
+          <article class="price-card">
+            <div class="price-card-top">
+              <h3>Ingresso inteiro</h3>
+              <p class="price-tag">Consulte <span>na compra</span></p>
+            </div>
+            <ul class="price-list">
+              <li>Valor padrão para sessões regulares</li>
+              <li>Compra online ou na bilheteria</li>
+              <li>Escolha de assento na Velox</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="https://www.veloxtickets.com/Portal/Ingresso/Cinema/Cornelio-Procopio" target="_blank" rel="noopener noreferrer">Ver valores na Velox</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="badge">Popular</div>
+            <div class="price-card-top">
+              <h3>Meia-entrada</h3>
+              <p class="price-tag">50% <span>do valor</span></p>
+            </div>
+            <ul class="price-list">
+              <li>Estudantes, idosos e casos previstos em lei</li>
+              <li>Apresente documento na entrada</li>
+              <li>Válido conforme legislação vigente</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://www.veloxtickets.com/Portal/Ingresso/Cinema/Cornelio-Procopio" target="_blank" rel="noopener noreferrer">Comprar com meia</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-top">
+              <h3>Dia de promoção</h3>
+              <p class="price-tag">Todos <span>pagam meia</span></p>
+            </div>
+            <ul class="price-list">
+              <li>Promoção em dias selecionados (consulte a programação)</li>
+              <li>Ótima opção para ir com a família</li>
+              <li>Sujeito a lotação e regras da sessão</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#programacao" data-filter-link="promocao">Ver sessões em promoção</a>
+          </article>
+        </div>
+
+        <div class="promo-banner">
+          <div>
+            <strong>Dica:</strong> na terça-feira costumam ocorrer sessões promocionais. Confira o selo <span class="mini-badge">Promoção</span> na programação.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="informacoes">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Informações práticas</p>
+          <h2>Tudo para sua visita</h2>
+          <p class="section-lead">Planeje sua ida ao Cine Cornélio Procópio com facilidade.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-cards">
+            <article class="info-card">
+              <h3><span class="info-icon" aria-hidden="true">📍</span> Endereço</h3>
+              <p>Av. XV de Novembro, 84 - Centro<br>Cornélio Procópio - PR, 86300-216</p>
+              <a class="inline-link" href="https://www.google.com/maps/search/?api=1&query=Av.+XV+de+Novembro,+84,+Corn%C3%A9lio+Proc%C3%B3pio+-+PR" target="_blank" rel="noopener noreferrer">Como chegar no Google Maps</a>
+            </article>
+
+            <article class="info-card">
+              <h3><span class="info-icon" aria-hidden="true">💬</span> Contato</h3>
+              <p>
+                <a class="inline-link" href="https://wa.me/554391248744" target="_blank" rel="noopener noreferrer">WhatsApp: (43) 9124-8744</a><br>
+                <a class="inline-link" href="tel:+554391248744">Ligar: (43) 9124-8744</a><br>
+                <a class="inline-link" href="mailto:cinercornelioprocopio@gmail.com">cinercornelioprocopio@gmail.com</a>
+              </p>
+            </article>
+
+            <article class="info-card">
+              <h3><span class="info-icon" aria-hidden="true">🍿</span> Bomboniere</h3>
+              <p>Pipoca, bebidas e combos para completar a sessão. Você também pode pedir pelo iFood.</p>
+              <a class="inline-link" href="https://www.ifood.com.br/delivery/cornelio-procopio-pr/cine-cornelio-procopio-setor-01/a8b0571d-1a76-40cf-8d56-7292cf086f65" target="_blank" rel="noopener noreferrer">Abrir cardápio no iFood</a>
+            </article>
+
+            <article class="info-card">
+              <h3><span class="info-icon" aria-hidden="true">ℹ️</span> Dicas</h3>
+              <ul class="simple-list">
+                <li>Chegue com antecedência para retirar/validar ingressos.</li>
+                <li>Leve documento para meia-entrada.</li>
+                <li>Classificação indicativa deve ser respeitada.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="map-card">
+            <div class="map-card-header">
+              <strong>Localização</strong>
+              <span>Centro de Cornélio Procópio</span>
+            </div>
+            <div class="map-embed">
+              <iframe
+                title="Mapa - Cine Cornélio Procópio"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Av.+XV+de+Novembro,+84,+Corn%C3%A9lio+Proc%C3%B3pio+-+PR&output=embed">
+              </iframe>
+            </div>
+            <a class="btn btn-secondary btn-block" href="https://www.google.com/maps/search/?api=1&query=Av.+XV+de+Novembro,+84,+Corn%C3%A9lio+Proc%C3%B3pio+-+PR" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container faq-inner">
+        <div class="section-head">
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2>Perguntas rápidas</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Como compro ingresso online?</summary>
+            <p>Escolha o filme e o horário na programação e clique no botão da sessão. Você será direcionado para a Velox Tickets para concluir a compra.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quem tem direito à meia-entrada?</summary>
+            <p>Estudantes, idosos, PCD e outros casos previstos em lei. É necessário apresentar documento comprobatório na entrada.</p>
+          </details>
+          <details class="faq-item">
+            <summary>A programação muda quando?</summary>
+            <p>A programação é atualizada semanalmente, normalmente às quintas-feiras, seguindo as estreias nacionais.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Posso pedir lanche pelo iFood?</summary>
+            <p>Sim. A bomboniere do Cine Cornélio Procópio está disponível no iFood pelo link desta página.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand-footer" aria-label="Cine Cornélio Procópio">
+          <img class="brand-logo brand-logo-footer" src="assets/Identidade%20Visual%20CineCP%20principal.png" alt="Cine Cornélio Procópio" width="1117" height="293" loading="lazy" decoding="async">
+        </div>
+        <p>Projeção Full Laser, grandes lançamentos e uma experiência de cinema no centro de Cornélio Procópio.</p>
+        <div class="social-row">
+          <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (adicionar link oficial)">Instagram</a>
+          <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (adicionar link oficial)">Facebook</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#programacao">Programação</a></li>
+          <li><a href="#em-breve">Em breve</a></li>
+          <li><a href="#precos">Preços</a></li>
+          <li><a href="#informacoes">Informações</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="https://wa.me/554391248744" target="_blank" rel="noopener noreferrer">WhatsApp: (43) 9124-8744</a></li>
+          <li><a href="mailto:cinercornelioprocopio@gmail.com">cinercornelioprocopio@gmail.com</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Av.+XV+de+Novembro,+84,+Corn%C3%A9lio+Proc%C3%B3pio+-+PR" target="_blank" rel="noopener noreferrer">Av. XV de Novembro, 84</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Ingressos</h3>
+        <p>Compra segura via Velox Tickets.</p>
+        <a class="btn btn-primary btn-sm" href="https://www.veloxtickets.com/Portal/Ingresso/Cinema/Cornelio-Procopio" target="_blank" rel="noopener noreferrer">Comprar ingresso</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> Cine Cornélio Procópio. Todos os direitos reservados.</p>
+      <p class="footer-note">Site demonstrativo de redesign (MVP) para apresentação.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
